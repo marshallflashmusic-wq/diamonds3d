@@ -1,0 +1,39 @@
+# La app de la tele como app de verdad (XcodeGen). El código es el de tele/DiamondsTele.swiftpm
+name: DiamondsTele
+options:
+  bundleIdPrefix: com.electricgames
+  deploymentTarget:
+    iOS: "18.0"
+targets:
+  DiamondsTele:
+    type: application
+    platform: iOS
+    sources:
+      - path: fuente
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.electricgames.diamondstele
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "2"
+        MARKETING_VERSION: "6.0"
+        CURRENT_PROJECT_VERSION: "6"
+        CODE_SIGNING_ALLOWED: "NO"
+        CODE_SIGNING_REQUIRED: "NO"
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: Diamonds Tele
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        GCSupportsControllerUserInteraction: true
+        GCSupportedGameControllers:
+          - ProfileName: ExtendedGamepad
+        NSMicrophoneUsageDescription: Para hablar con los demás en las partidas en línea.
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: true
+          UISceneConfigurations:
+            UIWindowSceneSessionRoleExternalDisplayNonInteractive:
+              - UISceneConfigurationName: Tele
+                UISceneDelegateClassName: TeleEscena
