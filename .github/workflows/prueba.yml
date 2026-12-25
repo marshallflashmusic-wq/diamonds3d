@@ -1,0 +1,73 @@
+name: prueba-tele
+on:
+  push:
+    branches: [prueba]
+permissions:
+  contents: write
+jobs:
+  tele:
+    runs-on: macos-26
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compila para el simulador
+        run: |
+          sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)"
+          brew install xcodegen
+          xcodegen generate
+          xcodebuild -project DiamondsTele.xcodeproj -scheme DiamondsTele -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath simu CODE_SIGNING_ALLOWED=NO build -quiet
+      - name: iPad con una tele de 1920x1080
+        continue-on-error: true
+        timeout-minutes: 12
+        run: |
+          mkdir -p salida
+          I=$(xcrun simctl list devices available | grep -m1 iPad | grep -oE '[0-9A-F-]{36}')
+          xcrun simctl boot "$I"
+          open -a Simulator --args -CurrentDeviceUDID "$I"
+          xcrun simctl bootstatus "$I"
+          sleep 10
+          cat > menu.applescript <<'A'
+          tell application "Simulator" to activate
+          delay 2
+          tell application "System Events" to tell process "Simulator"
+            set m to menu 1 of menu bar item "I/O" of menu bar 1
+            set nombres to name of menu items of m
+            repeat with e in menu items of m
+              if (name of e as text) contains "External Display" then
+                set s to menu 1 of e
+                set nombres to nombres & (name of menu items of s)
+                repeat with r in menu items of s
+                  if (name of r as text) contains "1080" then
+                    click r
+                    exit repeat
+                  end if
+                end repeat
+              end if
+            end repeat
+            return nombres
+          end tell
+          A
+          osascript menu.applescript > salida/menu.txt 2>&1 || true
+          cat salida/menu.txt
+          sleep 5
+          xcrun simctl io "$I" enumerate > salida/pantallas.txt 2>&1 || true
+          xcrun simctl install "$I" simu/Build/Products/Debug-iphonesimulator/DiamondsTele.app
+          xcrun simctl launch "$I" com.electricgames.diamondstele
+          sleep 45
+          xcrun simctl io "$I" screenshot salida/ipad.png || true
+          xcrun simctl io "$I" screenshot --display=external salida/tele.png || true
+          screencapture -x salida/mac.png || true
+          ls -l salida
+      - name: Resultado
+        if: always()
+        env:
+          LLAVE: ${{ github.token }}
+        run: |
+          mkdir -p salida && cd salida
+          echo "${{ github.sha }} ${{ job.status }}" > estado.txt
+          git init -q -b salida-prueba
+          git config user.name compila
+          git config user.email app@localhost
+          git add -A
+          git commit -qm "Resultado de la prueba"
+          git push -qf "https://x-access-token:$LLAVE@github.com/${{ github.repository }}.git" salida-prueba
