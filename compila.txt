@@ -1,0 +1,362 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project DiamondsTele.xcodeproj -scheme DiamondsTele -configuration Release -sdk iphoneos -destination generic/platform=iOS -derivedDataPath sale CODE_SIGNING_ALLOWED=NO build
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+    SDKROOT = iphoneos26.5
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'DiamondsTele' in project 'DiamondsTele' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: eb3ae73a9c62a0de821195ee6b8cdfc6
+Build description path: /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/XCBuildData/eb3ae73a9c62a0de821195ee6b8cdfc6.xcbuilddata
+CreateBuildDirectory /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products
+    cd /Users/runner/work/diamonds3d/diamonds3d/DiamondsTele.xcodeproj
+    builtin-create-build-directory /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products
+
+ClangStatCache /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk /Users/runner/work/diamonds3d/diamonds3d/sale/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache
+    cd /Users/runner/work/diamonds3d/diamonds3d/DiamondsTele.xcodeproj
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -o /Users/runner/work/diamonds3d/diamonds3d/sale/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex
+    cd /Users/runner/work/diamonds3d/diamonds3d/DiamondsTele.xcodeproj
+    builtin-create-build-directory /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex
+
+WriteAuxiliaryFile /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele-6c10dcfbb589ce204ef7aaa38a1ff685-VFS-iphoneos/all-product-headers.yaml
+    cd /Users/runner/work/diamonds3d/diamonds3d/DiamondsTele.xcodeproj
+    write-file /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele-6c10dcfbb589ce204ef7aaa38a1ff685-VFS-iphoneos/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/diamonds3d/diamonds3d/DiamondsTele.xcodeproj
+    builtin-create-build-directory /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos
+    cd /Users/runner/work/diamonds3d/diamonds3d/DiamondsTele.xcodeproj
+    builtin-create-build-directory /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos
+
+CreateBuildDirectory /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/diamonds3d/diamonds3d/DiamondsTele.xcodeproj
+    builtin-create-build-directory /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+    cd /Users/runner/work/diamonds3d/diamonds3d/DiamondsTele.xcodeproj
+    builtin-create-build-directory /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+
+WriteAuxiliaryFile /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele.SwiftFileList (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    write-file /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele_const_extract_protocols.json (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    write-file /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele.SwiftConstValuesFileList (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    write-file /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele.LinkFileList (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    write-file /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele-OutputFileMap.json (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    write-file /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele.hmap (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    write-file /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele.hmap
+
+WriteAuxiliaryFile /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele.DependencyStaticMetadataFileList (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    write-file /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele.DependencyMetadataFileList (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    write-file /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele-project-headers.hmap (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    write-file /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele-own-target-headers.hmap (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    write-file /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele-generated-files.hmap (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    write-file /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele-all-target-headers.hmap (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    write-file /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele-all-non-framework-target-headers.hmap (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    write-file /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele-all-non-framework-target-headers.hmap
+
+MkDir /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    /bin/mkdir -p /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app
+
+ProcessInfoPlistFile /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app/Info.plist /Users/runner/work/diamonds3d/diamonds3d/Info.plist (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    builtin-infoPlistUtility /Users/runner/work/diamonds3d/diamonds3d/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app/PkgInfo -expandbuildsettings -format binary -platform iphoneos -requiredArchitecture arm64 -o /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app/Info.plist
+
+SwiftDriver DiamondsTele normal arm64 com.apple.xcode.tools.swift.compiler (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name DiamondsTele -O -whole-module-optimization @/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios18.0 -g -module-cache-path /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos -F /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/diamonds3d/diamonds3d/sale/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele-generated-files.hmap -Xcc -I/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele-own-target-headers.hmap -Xcc -I/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele-project-headers.hmap -Xcc -I/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele-Swift.h -working-directory /Users/runner/work/diamonds3d/diamonds3d -no-emit-module-separately-wmo
+
+SwiftDriver\ Compilation DiamondsTele normal arm64 com.apple.xcode.tools.swift.compiler (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name DiamondsTele -O -whole-module-optimization @/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios18.0 -g -module-cache-path /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos -F /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/diamonds3d/diamonds3d/sale/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele-generated-files.hmap -Xcc -I/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele-own-target-headers.hmap -Xcc -I/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele-project-headers.hmap -Xcc -I/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele-Swift.h -working-directory /Users/runner/work/diamonds3d/diamonds3d -no-emit-module-separately-wmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_Builtin_float-2R20LPG6ZZ1TKP93TNC4FXA2U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/SwiftShims-4OPVFN99STMPNYTIO512ME3MJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/DeveloperToolsSupport-AY8Y8H9SCPU511IW947TP8FNK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_Builtin_stdarg-AGULTVF8ST1R175CDXH3IMFZY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_Builtin_stdbool-C7ROJZ13RNKS0JH1HD8XKXANG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_SwiftConcurrencyShims-5PE5WIP04OK12X151JHBFTRZ7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_Builtin_stddef-BCJ4L5DN61X2NJ966NTFGH4QS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_AvailabilityInternal-LURR1DN28QAH5LO25SNWN6M9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/ptrcheck-8FLF793T63E994S5OYLPFP25Q.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/ptrauth-E1ZWL3BJZMOS43JUTY8LI7CYW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_DarwinFoundation1-KW4XWD1X4WGAQMXSPDAPU2Y5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_DarwinFoundation2-66KN55ZJZSFCCDPT9WTPFCXTY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_Builtin_limits-489ZHIUDUUD48TWOCR2K349CI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_Builtin_stdint-8HF8BAI10FBHY718BJMAP998U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/sys_types-7XAXOK0CEZYG1F4J4C25GGIPJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_Builtin_tgmath-4IPICNO9U3Z9HHWOYHJJ56P40.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_Builtin_intrinsics-7KB3126BHRJFL828G7WOK401O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_Builtin_stdatomic-AW81R947RYNT0O09QO05SFGXC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_DarwinFoundation3-CYR3LUQAJ3J2VMAM8OE1PKMS7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_Builtin_inttypes-Q69I3HVRCB01J1YU363H1GZ8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/Darwin-1ZB1HISSNLSKYATGNOM3O64VY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/simd-ERMBDJAMLIR5D1C4LVX44LUR9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/ObjectiveC-B92VCJ0PJX69CCLA96CAESV69.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/MachO-6BBJ6V59QH2D31O05VHB0G3B5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/os_object-4NLMDJ199VLM92RT6AD6HG64G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/os_workgroup-6F97QQ2LJWSL139QXPRY84JPQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/Dispatch-DGG3WLO7AGCVAZJXTADF37ZS5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/Spatial-A1HHWERSDYPVDTD5Y8VBIPABO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/dnssd-4HE6OCAI1JPJIPULQL75O7PO5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/CoreFoundation-A7EASROGATNVYV5SY1XDSH4UX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/XPC-840X1XMT86MO93LGLOA5NT3ND.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/Security-BZNEG8RSDLSNHI2IGYI5SDUNG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/CoreAudioTypes-2I16DU300RVH66ZKUUF0R0KA0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/CoreGraphics-23PSUBM8AT918H5DOGOCBMWU3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/CoreServices-ATHGN0A1ETODUPFIW0FYQ6M0K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/CoreAudio-4DK98LMD4T46Q5X56EB46V0YH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/CFNetwork-30OEFDJ3BEG8A9AONPPPOHUUT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/ImageIO-F3DKSI7GEVD7O97BU0GPS7NJX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/CoreText-9RA6DJMIYP99MUZDYNKA0S29H.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/os-2AFBNQ2OJCBIDTC38JGJSI25C.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/Foundation-5CLZP4XOT5CWFDZH1NU19SFN3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/CoreTransferable-DWTSXG28JDQ3EA5YP01GD5ICF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/Network-30JAA97OKMCPMW16ZWC6W7NJB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/CoreMIDI-DPK6GK6FQY1ISX7YWTKQCWUVU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/UniformTypeIdentifiers-AD3GTJXS6V2OYKVGOBZTD0F8W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/IOSurface-8CTOG7GJT5VGGR5H1WMWL34KA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/FileProvider-9LBN606MX60E9G4DTH51C1QRY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/AudioToolbox-89D5WY1KH3ROHLVR9CIJZ21VD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/Accessibility-7UWPSKLYM4LDEGFK2JDO8N35M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/DataDetection-89YVID0F5EX8D8Y3BAUXCWYA3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/UserNotifications-42BUY39U9681W5FAPDVWSCJ1B.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/OSLog-F1T934UNI9MWRCE54LRK6OSXX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/CoreData-CP1WL1XQY4VOZFG2MPB210RR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/UIUtilities-6HEZKP48E16ZLWJH43S6M9E10.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/Metal-ES35F3WI3RXME4NK8QZZUK8TG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/OpenGLES-D5FU2ERF7UFLMBSVHYY51INC9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/AVRouting-256NACO4DFW2M2RYO7QVPIGVH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/Symbols-2B8EW1XGRG78O2JP7YRNX6KOG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/CoreVideo-7DVHXJFKBM1XO96XSLNXNSANS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/CoreMedia-31F4LV0PB53M1V2MMAPYDGJIE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/CoreImage-4H9HSIOEB5JGNIRZNVM5WJ3MO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/QuartzCore-7EV1H1RQ48QTSLSL6QLVNONA8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/SwiftUICore-56ZVEG6O0228GTR6X40TCK7NM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/MediaToolbox-6Q701H1ZY17QXNO96QVE17IV3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/AVFAudio-BPLJYQAV0GAL9Q4K6ORFX6MF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/UIKit-3CSPD93Q29FSDI3W832LV0QH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/AVFoundation-6DSKZXPCQQBDOP1BYBBKQYMAR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/SwiftUI-CBE8EX0G2XZM8ZNB40JDRV989.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/GameController-9MG326FBRMJK9EYGU82D33AMG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/WebKit-EJS2HB4FIRRUQEU27XNSCIVRN.pcm
+
+SwiftCompile normal arm64 Compiling\ Modelo.swift,\ MyApp.swift,\ Panel.swift,\ Puente.swift,\ Tele.swift /Users/runner/work/diamonds3d/diamonds3d/fuente/Modelo.swift /Users/runner/work/diamonds3d/diamonds3d/fuente/MyApp.swift /Users/runner/work/diamonds3d/diamonds3d/fuente/Panel.swift /Users/runner/work/diamonds3d/diamonds3d/fuente/Puente.swift /Users/runner/work/diamonds3d/diamonds3d/fuente/Tele.swift /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/SwiftUICore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Metal.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Network.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/AVFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Foundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/SwiftUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreGraphics.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UIKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation2.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/XPC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/AudioToolbox.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreVideo.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/FileProvider.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Concurrency.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_GameController_SwiftUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_StringProcessing.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Observation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreImage.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Synchronization.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/ObjectiveC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Builtin_float.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/AVFAudio.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation1.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Spatial.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Symbols.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreData.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreText.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Swift.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Darwin.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreAudio.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Distributed.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreTransferable.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreMIDI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/os.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/QuartzCore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Accessibility.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_WebKit_SwiftUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/WebKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DataDetection.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/GameController.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/simd.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreMedia.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UniformTypeIdentifiers.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation3.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Combine.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/System.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/OSLog.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DeveloperToolsSupport.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Dispatch.swiftmodule/arm64e-apple-ios.swiftmodule /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/CoreMIDI-DPK6GK6FQY1ISX7YWTKQCWUVU.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/Dispatch-DGG3WLO7AGCVAZJXTADF37ZS5.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/MediaToolbox-6Q701H1ZY17QXNO96QVE17IV3.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/UIUtilities-6HEZKP48E16ZLWJH43S6M9E10.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/CoreGraphics-23PSUBM8AT918H5DOGOCBMWU3.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/UniformTypeIdentifiers-AD3GTJXS6V2OYKVGOBZTD0F8W.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_Builtin_stdbool-C7ROJZ13RNKS0JH1HD8XKXANG.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_Builtin_float-2R20LPG6ZZ1TKP93TNC4FXA2U.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/Symbols-2B8EW1XGRG78O2JP7YRNX6KOG.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/AVRouting-256NACO4DFW2M2RYO7QVPIGVH.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/CoreImage-4H9HSIOEB5JGNIRZNVM5WJ3MO.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/ptrauth-E1ZWL3BJZMOS43JUTY8LI7CYW.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_DarwinFoundation3-CYR3LUQAJ3J2VMAM8OE1PKMS7.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_Builtin_stdarg-AGULTVF8ST1R175CDXH3IMFZY.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/WebKit-EJS2HB4FIRRUQEU27XNSCIVRN.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/QuartzCore-7EV1H1RQ48QTSLSL6QLVNONA8.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/Spatial-A1HHWERSDYPVDTD5Y8VBIPABO.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/SwiftUI-CBE8EX0G2XZM8ZNB40JDRV989.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/SwiftUICore-56ZVEG6O0228GTR6X40TCK7NM.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/Accessibility-7UWPSKLYM4LDEGFK2JDO8N35M.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/GameController-9MG326FBRMJK9EYGU82D33AMG.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/CoreData-CP1WL1XQY4VOZFG2MPB210RR.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/CoreMedia-31F4LV0PB53M1V2MMAPYDGJIE.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/Metal-ES35F3WI3RXME4NK8QZZUK8TG.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/UIKit-3CSPD93Q29FSDI3W832LV0QH.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_SwiftConcurrencyShims-5PE5WIP04OK12X151JHBFTRZ7.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/UserNotifications-42BUY39U9681W5FAPDVWSCJ1B.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/Security-BZNEG8RSDLSNHI2IGYI5SDUNG.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/os_workgroup-6F97QQ2LJWSL139QXPRY84JPQ.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/IOSurface-8CTOG7GJT5VGGR5H1WMWL34KA.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/Darwin-1ZB1HISSNLSKYATGNOM3O64VY.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/CoreFoundation-A7EASROGATNVYV5SY1XDSH4UX.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/OSLog-F1T934UNI9MWRCE54LRK6OSXX.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/ImageIO-F3DKSI7GEVD7O97BU0GPS7NJX.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_Builtin_limits-489ZHIUDUUD48TWOCR2K349CI.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/CoreAudio-4DK98LMD4T46Q5X56EB46V0YH.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/simd-ERMBDJAMLIR5D1C4LVX44LUR9.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/AVFAudio-BPLJYQAV0GAL9Q4K6ORFX6MF.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/FileProvider-9LBN606MX60E9G4DTH51C1QRY.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_Builtin_stdint-8HF8BAI10FBHY718BJMAP998U.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/DataDetection-89YVID0F5EX8D8Y3BAUXCWYA3.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/ObjectiveC-B92VCJ0PJX69CCLA96CAESV69.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/CFNetwork-30OEFDJ3BEG8A9AONPPPOHUUT.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/dnssd-4HE6OCAI1JPJIPULQL75O7PO5.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_Builtin_inttypes-Q69I3HVRCB01J1YU363H1GZ8.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/Network-30JAA97OKMCPMW16ZWC6W7NJB.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/OpenGLES-D5FU2ERF7UFLMBSVHYY51INC9.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/os-2AFBNQ2OJCBIDTC38JGJSI25C.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/ptrcheck-8FLF793T63E994S5OYLPFP25Q.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/SwiftShims-4OPVFN99STMPNYTIO512ME3MJ.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_Builtin_intrinsics-7KB3126BHRJFL828G7WOK401O.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/DeveloperToolsSupport-AY8Y8H9SCPU511IW947TP8FNK.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/CoreText-9RA6DJMIYP99MUZDYNKA0S29H.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/sys_types-7XAXOK0CEZYG1F4J4C25GGIPJ.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_AvailabilityInternal-LURR1DN28QAH5LO25SNWN6M9.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_Builtin_stddef-BCJ4L5DN61X2NJ966NTFGH4QS.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_Builtin_tgmath-4IPICNO9U3Z9HHWOYHJJ56P40.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/MachO-6BBJ6V59QH2D31O05VHB0G3B5.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_Builtin_stdatomic-AW81R947RYNT0O09QO05SFGXC.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_DarwinFoundation1-KW4XWD1X4WGAQMXSPDAPU2Y5.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/Foundation-5CLZP4XOT5CWFDZH1NU19SFN3.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/CoreTransferable-DWTSXG28JDQ3EA5YP01GD5ICF.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/os_object-4NLMDJ199VLM92RT6AD6HG64G.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/XPC-840X1XMT86MO93LGLOA5NT3ND.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/CoreAudioTypes-2I16DU300RVH66ZKUUF0R0KA0.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/_DarwinFoundation2-66KN55ZJZSFCCDPT9WTPFCXTY.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/AudioToolbox-89D5WY1KH3ROHLVR9CIJZ21VD.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/AVFoundation-6DSKZXPCQQBDOP1BYBBKQYMAR.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/CoreServices-ATHGN0A1ETODUPFIW0FYQ6M0K.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/CoreVideo-7DVHXJFKBM1XO96XSLNXNSANS.pcm /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele-dependencies-1.json (in target 'DiamondsTele' from project 'DiamondsTele')
+
+CompileSwift normal arm64 (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    
+/Users/runner/work/diamonds3d/diamonds3d/fuente/Modelo.swift:62:24: warning: 'screens' was deprecated in iOS 16.0: Use UIApplication.shared.openSessions to find open sessions with scenes from other screens
+        guard UIScreen.screens.count > 1, let p = UIScreen.screens.last else { apunta("el iPad no enseña ninguna tele a la app"); return }
+/Users/runner/work/diamonds3d/diamonds3d/fuente/Modelo.swift:62:60: warning: 'screens' was deprecated in iOS 16.0: Use UIApplication.shared.openSessions to find open sessions with scenes from other screens
+        guard UIScreen.screens.count > 1, let p = UIScreen.screens.last else { apunta("el iPad no enseña ninguna tele a la app"); return }
+/Users/runner/work/diamonds3d/diamonds3d/fuente/Modelo.swift:64:9: warning: setter for 'screen' was deprecated in iOS 13.0
+        v.screen = p
+        ^
+/Users/runner/work/diamonds3d/diamonds3d/fuente/Modelo.swift:188:30: warning: 'screens' was deprecated in iOS 16.0: Use UIApplication.shared.openSessions to find open sessions with scenes from other screens
+            let n = UIScreen.screens.count
+                             ^
+/Users/runner/work/diamonds3d/diamonds3d/fuente/Modelo.swift:266:38: warning: 'screens' was deprecated in iOS 16.0: Use UIApplication.shared.openSessions to find open sessions with scenes from other screens
+        let duplica: Bool = UIScreen.screens.contains(where: { $0.mirrored != nil })
+                                     ^
+/Users/runner/work/diamonds3d/diamonds3d/fuente/Modelo.swift:272:78: warning: 'screens' was deprecated in iOS 16.0: Use UIApplication.shared.openSessions to find open sessions with scenes from other screens
+        l.append("Ventana en la tele: \(siNo(enTele)), pantallas: \(UIScreen.screens.count)")
+                                                                             ^
+
+SwiftDriverJobDiscovery normal arm64 Compiling Modelo.swift, MyApp.swift, Panel.swift, Puente.swift, Tele.swift (in target 'DiamondsTele' from project 'DiamondsTele')
+
+SwiftDriver\ Compilation\ Requirements DiamondsTele normal arm64 com.apple.xcode.tools.swift.compiler (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name DiamondsTele -O -whole-module-optimization @/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios18.0 -g -module-cache-path /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos -F /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/diamonds3d/diamonds3d/sale/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/diamonds3d/diamonds3d/sale/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele-generated-files.hmap -Xcc -I/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele-own-target-headers.hmap -Xcc -I/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele-project-headers.hmap -Xcc -I/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele-Swift.h -working-directory /Users/runner/work/diamonds3d/diamonds3d -no-emit-module-separately-wmo
+
+SwiftMergeGeneratedHeaders /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DerivedSources/DiamondsTele-Swift.h /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele-Swift.h (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele-Swift.h -o /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DerivedSources/DiamondsTele-Swift.h
+
+Copy /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.swiftmodule/arm64-apple-ios.swiftmodule /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele.swiftmodule (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele.swiftmodule /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.swiftmodule/arm64-apple-ios.swiftmodule
+
+Copy /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.swiftmodule/arm64-apple-ios.swiftdoc /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele.swiftdoc (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele.swiftdoc /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.swiftmodule/arm64-apple-ios.swiftdoc
+
+Copy /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.swiftmodule/arm64-apple-ios.abi.json /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele.abi.json (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele.abi.json /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.swiftmodule/arm64-apple-ios.abi.json
+
+Copy /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele.swiftsourceinfo (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele.swiftsourceinfo /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo
+
+Ld /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app/DiamondsTele normal (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios18.0 -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -Os -L/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -L/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos -F/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -F/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos -filelist /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele_lto.o -Xlinker -dependency_info -Xlinker /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele.swiftmodule @/Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele-linker-args.resp -o /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app/DiamondsTele
+
+GenerateDSYMFile /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app.dSYM /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app/DiamondsTele (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app/DiamondsTele -o /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app.dSYM
+
+ExtractAppIntentsMetadata (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.wqztyH/Metal.xctoolchain --module-name DiamondsTele --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 18.0 --bundle-identifier com.electricgames.diamondstele --output /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app --target-triple arm64-apple-ios18.0 --binary-file /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app/DiamondsTele --dependency-file /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele_dependency_info.dat --stringsdata-file /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele.SwiftFileList --metadata-file-list /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/Objects-normal/arm64/DiamondsTele.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-25 00:07:53.123 appintentsmetadataprocessor[1929:9328] Starting appintentsmetadataprocessor export
+2026-12-25 00:07:53.135 appintentsmetadataprocessor[1929:9328] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app/DiamondsTele --scan-folder /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app/Frameworks --scan-folder /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app/PlugIns --scan-folder /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app/SystemExtensions --scan-folder /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app/Extensions --platform iphoneos --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.wqztyH/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+Ignoring --strip-bitcode because --sign was not passed
+
+AppIntentsSSUTraining (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app/Info.plist --temp-dir-path /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/ssu --bundle-id com.electricgames.diamondstele --product-path /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app --extracted-metadata-path /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app/Metadata.appintents --metadata-file-list /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Intermediates.noindex/DiamondsTele.build/Release-iphoneos/DiamondsTele.build/DiamondsTele.DependencyMetadataFileList --source-file /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app/Info.plist --archive-ssu-assets
+2026-12-25 00:07:53.174 appintentsnltrainingprocessor[1946:9375] Parsing options for appintentsnltrainingprocessor
+2026-12-25 00:07:53.175 appintentsnltrainingprocessor[1946:9375] Starting AppIntents SSU YAML Generation
+2026-12-25 00:07:53.179 appintentsnltrainingprocessor[1946:9375] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    builtin-RegisterExecutionPolicyException /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app
+
+Validate /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    builtin-validationUtility /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app (in target 'DiamondsTele' from project 'DiamondsTele')
+    cd /Users/runner/work/diamonds3d/diamonds3d
+    /usr/bin/touch -c /Users/runner/work/diamonds3d/diamonds3d/sale/Build/Products/Release-iphoneos/DiamondsTele.app
+
+** BUILD SUCCEEDED **
+
